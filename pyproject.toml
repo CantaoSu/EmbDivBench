@@ -11,10 +11,7 @@ requires-python = ">=3.11"
 license = "MIT"
 keywords = ["diversity", "nlp", "embeddings", "text-diversity", "metrics"]
 authors = [
-    {name = "Cantao Su", email = "c.su@uu.nl"},
-    {name = "Anna Wegmann"},
-    {name = "Esther Ploeger"},
-    {name = "Dong Nguyen"},
+    {name = "Anonymous Authors"},
 ]
 dependencies = [
     "datasets~=3.3.2",
